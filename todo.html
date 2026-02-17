@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>My Tasks</h1>
+        </header>
+
+        <div class="task-form">
+            <input type="text" id="task-text" placeholder="What needs to be done?" required>
+            <input type="text" id="task-list" placeholder="List (e.g., Work, Personal)" value="General">
+            <input type="date" id="task-date">
+            <input type="time" id="task-time">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <div id="task-container">
+            </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

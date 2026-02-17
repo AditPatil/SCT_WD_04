@@ -1,0 +1,109 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.app-container {
+    background: #fff;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+header h1 {
+    margin-top: 0;
+    text-align: center;
+    color: #2c3e50;
+}
+
+.task-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #eee;
+}
+
+.task-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    flex: 1 1 45%; /* Makes inputs responsive */
+}
+
+.task-form button {
+    flex: 1 1 100%;
+    padding: 10px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.task-form button:hover {
+    background-color: #219653;
+}
+
+.list-group {
+    margin-bottom: 20px;
+}
+
+.list-group h2 {
+    font-size: 1.2rem;
+    color: #2980b9;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background: #f9f9f9;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border-left: 4px solid #3498db;
+}
+
+.task-item.completed {
+    opacity: 0.6;
+    border-left-color: #bdc3c7;
+}
+
+.task-item.completed .task-details span {
+    text-decoration: line-through;
+}
+
+.task-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-meta {
+    font-size: 0.8rem;
+    color: #7f8c8d;
+    margin-top: 4px;
+}
+
+.task-actions button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.btn-complete { background-color: #f1c40f; color: #fff; }
+.btn-edit { background-color: #3498db; color: #fff; }
+.btn-delete { background-color: #e74c3c; color: #fff; }
